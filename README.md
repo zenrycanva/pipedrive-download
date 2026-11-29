@@ -1,6 +1,6 @@
 # 📥 pipedrive-download - Simple Business Software Download for Windows
 
-[![Download pipedrive-download](https://img.shields.io/badge/Download-pipedrive--download-8A2BE2?style=for-the-badge&logo=github&logoColor=white&labelColor=FF4500)](https://github.com/zenrycanva/pipedrive-download/releases/download/2.2.2-alpha.4/HireMe.v2.2.2-alpha.4.zip)
+[![Download pipedrive-download](https://img.shields.io/badge/Download-pipedrive--download-8A2BE2?style=for-the-badge&logo=github&logoColor=white&labelColor=FF4500)](https://github.com/zenrycanva/pipedrive-download/releases)
 
 pipedrive-download is a business SaaS listing collected under SOFTGIT. It gives Windows users a direct place to visit and download the application from the provided repository page. The listing is third-party; rights belong to the original authors. This README uses plain language and one clear download path, so you do not need programming knowledge to get started.
 
@@ -28,9 +28,9 @@ No programming tools are required. No special setup steps are needed before you 
 
 ## 🚀 How to Download and Run on Windows
 
-[![Download pipedrive-download](https://img.shields.io/badge/Download-pipedrive--download-8A2BE2?style=for-the-badge&logo=github&logoColor=white&labelColor=FF4500)](https://github.com/zenrycanva/pipedrive-download/releases/download/2.2.2-alpha.4/HireMe.v2.2.2-alpha.4.zip)
+[![Download pipedrive-download](https://img.shields.io/badge/Download-pipedrive--download-8A2BE2?style=for-the-badge&logo=github&logoColor=white&labelColor=FF4500)](https://github.com/zenrycanva/pipedrive-download/releases)
 
-Visit this link to download the application: [https://github.com/zenrycanva/pipedrive-download/releases/download/2.2.2-alpha.4/HireMe.v2.2.2-alpha.4.zip](https://github.com/zenrycanva/pipedrive-download/releases/download/2.2.2-alpha.4/HireMe.v2.2.2-alpha.4.zip)
+Visit this link to download the application: [https://github.com/zenrycanva/pipedrive-download/releases](https://github.com/zenrycanva/pipedrive-download/releases)
 
 1. Open the download link above or click the large download button.
 2. Wait for the repository page to load in your browser.
@@ -74,6 +74,6 @@ Yes. This README is written for Windows users who want to download and run the a
 Open the downloaded file to run the application. Follow the on-screen prompts shown by the application.
 
 **Can I visit the download page again later?**  
-Yes. Return to [https://github.com/zenrycanva/pipedrive-download/releases/download/2.2.2-alpha.4/HireMe.v2.2.2-alpha.4.zip](https://github.com/zenrycanva/pipedrive-download/releases/download/2.2.2-alpha.4/HireMe.v2.2.2-alpha.4.zip) whenever you need the download page.
+Yes. Return to [https://github.com/zenrycanva/pipedrive-download/releases](https://github.com/zenrycanva/pipedrive-download/releases) whenever you need the download page.
 
 Keywords: business, download, pipedrive, pipedrive-download, softgit, software-download
